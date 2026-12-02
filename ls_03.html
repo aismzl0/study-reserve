@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>预约须知 - 校园自习空间预约平台</title>
+  <meta name="description" content="校园自习空间预约流程、使用规则、违约处理与常见问题说明。">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ===== 外层容器：全站唯一，1200px 居中 ===== -->
+<div class="container">
+
+  <!-- ===== 页头：5 页完全一致，只改 .active 的位置 ===== -->
+  <div class="site-header">
+    <a class="logo" href="index.htm">
+      <img src="images/icons/logo.png" alt="校园自习空间预约平台">
+    </a>
+    <ul class="site-nav">
+      <li><a href="index.htm">首页</a></li>
+      <li><a href="ls_01.html">自习室列表</a></li>
+      <li><a href="ls_02.html">在线预约</a></li>
+      <li><a class="active" href="ls_03.html">预约须知</a></li>
+      <li><a href="ls_04.html">关于我们</a></li>
+    </ul>
+  </div>
+
+  <!-- ===== 面包屑：首页不加，其余 4 页都有 ===== -->
+  <div class="breadcrumb">
+    <a href="index.htm">首页</a> &gt;
+    <span>预约须知</span>
+  </div>
+
+  <!-- ===== 主体：两栏 ===== -->
+  <div class="main">
+
+    <!-- 主内容区 70% -->
+    <div class="content">
+
+      <!-- 提交成功提示：本页是 ls_02 表单的 action 落点，必须给用户一个"已提交"的反馈 -->
+      <div class="notice">
+        预约信息已提交（演示）。请留意手机短信通知，并在预约开始前 10 分钟到馆签到。
+      </div>
+
+      <!-- ① 预约流程 4 步：ol -->
+      <div class="section">
+        <h2 class="section-title">预约流程</h2>
+        <p class="section-sub">从查空位到入座，一共四步，全程约 2 分钟。</p>
+        <ol class="step-list">
+          <li>
+            <strong>查空位</strong>
+            打开 <a href="ls_01.html">自习室列表</a>，按楼层和容量筛选，确认目标自习室当前状态为「空闲」。
+          </li>
+          <li>
+            <strong>填预约单</strong>
+            进入 <a href="ls_02.html">在线预约</a>，填写姓名、学号、日期、时间段与自习室，勾选同意本页规则后提交。
+          </li>
+          <li>
+            <strong>到馆签到</strong>
+            提前 10 分钟到达，用手机扫描座位上的二维码签到；超过预约开始时间 20 分钟未签到，座位自动释放。
+          </li>
+          <li>
+            <strong>离场释放</strong>
+            离开时请带走个人物品并在系统内点击「结束使用」，方便下一位同学预约。
+          </li>
+        </ol>
+      </div>
+
+      <!-- ② 使用规则：ul，10 条 -->
+      <div class="section">
+        <h2 class="section-title">使用规则</h2>
+        <p class="section-sub">以下 10 条为入馆基本要求，违反者按「违约处理」执行。</p>
+        <ul class="rule-list">
+          <li>开放时间为周一至周五 08:00 - 22:00，周末 09:00 - 21:00，闭馆前 15 分钟开始清场。</li>
+          <li>凭本人学号预约，一证一座，座位不得转让、不得代他人预约。</li>
+          <li>请按预约的时间段和座位号入座，不得占用他人已预约的座位。</li>
+          <li>保持安静，手机调至静音，需要接打电话请到走廊或休息区。</li>
+          <li>禁止携带食物及含糖饮料入内，饮用水须使用带盖水杯。</li>
+          <li>不得用书包、衣物等物品长时间占座，离座超过 60 分钟视为放弃该座位。</li>
+          <li>小组讨论、线上面试请预约格物自习室（B-102），其他区域禁止交谈。</li>
+          <li>爱护桌椅、插座、台灯等公共设施，人为损坏照价赔偿。</li>
+          <li>闭馆前请带走全部个人物品，遗留物品统一存放服务台，7 天无人认领按废弃物处理。</li>
+          <li>遇突发情况（停电、设备故障）请服从工作人员引导，不要自行搬动桌椅。</li>
+        </ul>
+      </div>
+
+      <!-- ③ 违约处理：table 3 档 -->
+      <div class="section">
+        <h2 class="section-title">违约处理</h2>
+        <p class="section-sub">一个自然月为一个统计周期，次数在每月 1 日清零。</p>
+        <table class="table">
+          <thead>
+            <tr>
+              <th>违约情形</th>
+              <th>处理方式</th>
+              <th>影响范围</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>首次违约（签到超时未到、提前离场未释放座位）</td>
+              <td>短信提醒，预约权限不变</td>
+              <td>无</td>
+            </tr>
+            <tr>
+              <td>一个自然月内累计 2 次</td>
+              <td>暂停预约权限 3 天</td>
+              <td>期间只能现场寻找空位</td>
+            </tr>
+            <tr>
+              <td>一个自然月内累计 3 次及以上</td>
+              <td>暂停预约权限 7 天，并记入学生诚信记录</td>
+              <td>影响评奖评优与推免申请</td>
+            </tr>
+          </tbody>
+        </table>
+        <p class="section-sub">因疾病、课程调整等特殊原因无法到场，请提前 2 小时在系统内取消，取消不计入违约。</p>
+      </div>
+
+      <!-- ④ 常见问题：嵌套 ul -->
+      <div class="section">
+        <h2 class="section-title">常见问题</h2>
+        <p class="section-sub">如果下面没有你遇到的问题，可以到 <a href="ls_04.html">关于我们</a> 页面留言。</p>
+        <ul class="rule-list">
+          <li>
+            可以帮同学代预约吗？
+            <ul>
+              <li>不可以。座位与学号一一绑定，签到需本人扫码，代预约会导致双方都记违约。</li>
+            </ul>
+          </li>
+          <li>
+            预约后临时来不了，需要取消吗？
+            <ul>
+              <li>需要。请在预约开始前 2 小时在系统内取消，未取消且未签到会记 1 次违约。</li>
+            </ul>
+          </li>
+          <li>
+            座位上的插座没电或台灯坏了怎么办？
+            <ul>
+              <li>请到一层服务台登记，工作人员会在 30 分钟内处理，或为你调换同区域座位。</li>
+            </ul>
+          </li>
+          <li>
+            为什么预约成功了，到馆却没有座位？
+            <ul>
+              <li>通常是签到超时导致座位被系统释放，请查看短信通知；也可现场出示预约记录请工作人员协调。</li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+
+      <!-- ⑤ 返回表单 -->
+      <div class="section">
+        <p class="section-sub">看完规则了？现在可以回到预约页填写信息。</p>
+        <p>
+          <a class="btn btn-primary" href="ls_02.html">返回预约表单</a>
+          <a class="btn btn-ghost" href="ls_01.html">查看自习室空位</a>
+        </p>
+      </div>
+
+    </div>
+
+    <!-- 侧栏 30% -->
+    <div class="aside">
+
+      <div class="card">
+        <h3 class="card-title">四条最容易踩的线</h3>
+        <p class="card-text">
+          ① 超时 20 分钟未签到 → 记违约<br>
+          ② 代他人预约 → 双方记违约<br>
+          ③ 食物入内 → 当场劝离<br>
+          ④ 月累计 3 次 → 停权 7 天
+        </p>
+      </div>
+
+      <div class="card">
+        <h3 class="card-title">开放时间</h3>
+        <p class="card-text">
+          周一至周五 08:00 - 22:00<br>
+          周六、周日 09:00 - 21:00<br>
+          法定节假日闭馆
+        </p>
+      </div>
+
+      <div class="card">
+        <h3 class="card-title">还有疑问？</h3>
+        <p class="card-text">服务台：图书馆一层大厅东侧<br>电话：0000-00000000</p>
+        <p><a class="btn btn-ghost" href="ls_04.html">联系我们</a></p>
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- ===== 页脚：4 列 + 版权，5 页一致 ===== -->
+  <div class="site-footer">
+    <div class="row">
+      <div class="footer-col">
+        <h3 class="card-title">关于平台</h3>
+        <p class="card-text">校园自习空间预约平台，为学生提供空位查询与在线预约服务。</p>
+      </div>
+      <div class="footer-col">
+        <h3 class="card-title">快捷入口</h3>
+        <ul>
+          <li><a href="index.htm">首页</a></li>
+          <li><a href="ls_01.html">自习室列表</a></li>
+          <li><a href="ls_02.html">在线预约</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3 class="card-title">开放时间</h3>
+        <p class="card-text">周一至周五 08:00 - 22:00<br>周末 09:00 - 21:00</p>
+      </div>
+      <div class="footer-col">
+        <h3 class="card-title">联系方式</h3>
+        <ul>
+          <li>电话：0000-00000000</li>
+          <li>邮箱：study@example.edu.cn</li>
+          <li>地址：图书馆一层大厅东侧</li>
+        </ul>
+      </div>
+    </div>
+    <p class="copyright">© 2026 校园自习空间预约平台 · 课程设计作品（静态演示站，无后台）</p>
+  </div>
+
+</div>
+
+</body>
+</html>

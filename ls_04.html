@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>关于我们 - 校园自习空间预约平台</title>
+  <meta name="description" content="校园自习空间预约平台介绍、团队分工、联系方式与意见反馈。">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ===== 外层容器：全站唯一，1200px 居中 ===== -->
+<div class="container">
+
+  <!-- ===== 页头：5 页完全一致，只改 .active 的位置 ===== -->
+  <div class="site-header">
+    <a class="logo" href="index.htm">
+      <img src="images/icons/logo.png" alt="校园自习空间预约平台">
+    </a>
+    <ul class="site-nav">
+      <li><a href="index.htm">首页</a></li>
+      <li><a href="ls_01.html">自习室列表</a></li>
+      <li><a href="ls_02.html">在线预约</a></li>
+      <li><a href="ls_03.html">预约须知</a></li>
+      <li><a class="active" href="ls_04.html">关于我们</a></li>
+    </ul>
+  </div>
+
+  <!-- ===== 面包屑：首页不加，其余 4 页都有 ===== -->
+  <div class="breadcrumb">
+    <a href="index.htm">首页</a> &gt;
+    <span>关于我们</span>
+  </div>
+
+  <!-- ===== 主体：两栏 ===== -->
+  <div class="main">
+
+    <!-- 主内容区 70% -->
+    <div class="content">
+
+      <!-- ① 平台介绍：p -->
+      <div class="section">
+        <h2 class="section-title">关于平台</h2>
+        <p>
+          校园自习空间预约平台由本校学生团队于 2026 年开发，初衷很简单：解决期末周「跑遍三层楼找不到一个空座」的问题。
+          平台将图书馆与教学楼的 6 处自习空间统一收录，提供实时空位查询、在线预约与规则公示三项服务，
+          让同学在宿舍就能确认哪里还有座位。
+        </p>
+        <p>
+          目前平台处于试运行阶段，覆盖静思阅览室、明德自习室、格物自习室、开放自习大厅、考研专区、通宵自习室共 6 个空间，
+          合计 486 个座位。开放预约的时间段为每天 08:00 至 22:00，可提前 7 天预约。
+        </p>
+        <p class="section-sub">
+          如对平台功能有建议，欢迎通过本页下方的反馈表单或邮件告诉我们，我们会在 3 个工作日内回复。
+        </p>
+      </div>
+
+      <!-- ② 团队分工：table 3 行 -->
+      <div class="section">
+        <h2 class="section-title">团队分工</h2>
+        <p class="section-sub">本项目为三人小组课程设计，分工按页面划分，各自独立提交后由组长统一合并。</p>
+        <table class="table">
+          <thead>
+            <tr>
+              <th>角色</th>
+              <th>姓名</th>
+              <th>负责文件</th>
+              <th>主要工作</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>组长</td>
+              <td>待填</td>
+              <td>index.htm、css/style.css、docs/</td>
+              <td>整体架构与目录规划、全局样式表、首页制作、全站联调与死链自检、答辩材料</td>
+            </tr>
+            <tr>
+              <td>组员 A</td>
+              <td>待填</td>
+              <td>ls_01.html</td>
+              <td>自习室列表页：筛选说明、自习室总表、6 张图文卡片、静态翻页</td>
+            </tr>
+            <tr>
+              <td>组员 B</td>
+              <td>待填</td>
+              <td>ls_02.html、ls_03.html、ls_04.html</td>
+              <td>在线预约表单、预约须知（流程/规则/违约/FAQ）、关于我们与意见反馈</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- ③ 联系方式：ul -->
+      <div class="section">
+        <h2 class="section-title">联系方式</h2>
+        <p class="section-sub">工作日 08:00 - 17:30 有人值守，其余时间请发邮件。</p>
+        <ul class="rule-list">
+          <li>服务台地址：图书馆一层大厅东侧</li>
+          <li>咨询电话：0000-00000000</li>
+          <li>意见邮箱：study@example.edu.cn</li>
+          <li>预约问题反馈：请先阅读 <a href="ls_03.html">预约须知</a>，仍有疑问再联系我们</li>
+          <li>响应时间：工作日 3 个工作日内回复，节假日顺延</li>
+        </ul>
+      </div>
+
+      <!-- ④ 意见反馈：form，2 个字段 -->
+      <div class="section">
+        <h2 class="section-title">意见反馈</h2>
+        <div class="notice">
+          本站为静态演示站，下方表单提交后页面会重新加载，<strong>内容不会被保存</strong>。真实反馈请发送邮件至上方意见邮箱。
+        </div>
+        <form class="form" action="ls_04.html" method="get">
+          <div class="form-item">
+            <label class="form-label" for="nickname">你的称呼</label>
+            <input class="form-input" type="text" id="nickname" name="nickname" placeholder="如：计算机学院 张同学">
+            <p class="form-tip">选填，方便我们回复时称呼你。</p>
+          </div>
+          <div class="form-item">
+            <label class="form-label" for="feedback">反馈内容</label>
+            <textarea class="form-textarea" id="feedback" name="feedback" rows="5" placeholder="请描述你遇到的问题或建议，例如哪间自习室信息不准确、哪个页面在手机上显示异常……"></textarea>
+          </div>
+          <div class="form-actions">
+            <button class="btn btn-primary" type="submit">提交反馈</button>
+            <button class="btn btn-ghost" type="reset">清空</button>
+          </div>
+        </form>
+      </div>
+
+      <!-- ⑤ 地图占位：img -->
+      <div class="section">
+        <h2 class="section-title">到馆路线</h2>
+        <p class="section-sub">自习空间分布在图书馆（1F、2F、4F）与教学楼 A、B、C 三栋，可按图中标注前往。</p>
+        <img src="images/icons/no-img.png" alt="校园自习空间分布示意图（占位图，正式版替换为校园平面图）">
+        <p class="section-sub">
+          不确定怎么走？先看 <a href="ls_01.html">自习室列表</a> 确认楼层与室号，或在服务台请工作人员引导。
+        </p>
+      </div>
+
+    </div>
+
+    <!-- 侧栏 30% -->
+    <div class="aside">
+
+      <div class="card">
+        <h3 class="card-title">服务时间</h3>
+        <p class="card-text">
+          在线预约：全天可用<br>
+          服务台值守：工作日 08:00 - 17:30<br>
+          电话咨询：同上
+        </p>
+      </div>
+
+      <div class="card">
+        <h3 class="card-title">反馈处理流程</h3>
+        <p class="card-text">
+          ① 提交反馈<br>
+          ② 1 个工作日内确认<br>
+          ③ 3 个工作日内答复<br>
+          ④ 涉及数据的 5 个工作日内修正
+        </p>
+      </div>
+
+      <div class="card">
+        <h3 class="card-title">快速入口</h3>
+        <p class="card-text">还没预约座位？</p>
+        <p><a class="btn btn-primary" href="ls_02.html">去预约</a></p>
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- ===== 页脚：4 列 + 版权，5 页一致 ===== -->
+  <div class="site-footer">
+    <div class="row">
+      <div class="footer-col">
+        <h3 class="card-title">关于平台</h3>
+        <p class="card-text">校园自习空间预约平台，为学生提供空位查询与在线预约服务。</p>
+      </div>
+      <div class="footer-col">
+        <h3 class="card-title">快捷入口</h3>
+        <ul>
+          <li><a href="index.htm">首页</a></li>
+          <li><a href="ls_01.html">自习室列表</a></li>
+          <li><a href="ls_03.html">预约须知</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3 class="card-title">开放时间</h3>
+        <p class="card-text">周一至周五 08:00 - 22:00<br>周末 09:00 - 21:00</p>
+      </div>
+      <div class="footer-col">
+        <h3 class="card-title">联系方式</h3>
+        <ul>
+          <li>电话：0000-00000000</li>
+          <li>邮箱：study@example.edu.cn</li>
+          <li>地址：图书馆一层大厅东侧</li>
+        </ul>
+      </div>
+    </div>
+    <p class="copyright">© 2026 校园自习空间预约平台 · 课程设计作品（静态演示站，无后台）</p>
+  </div>
+
+</div>
+
+</body>
+</html>

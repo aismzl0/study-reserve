@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>在线预约 - 校园自习空间预约平台</title>
+  <meta name="description" content="填写并提交校园自习空间预约申请单，选择日期、时间段与自习室。">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ===== 外层容器：全站唯一，1200px 居中 ===== -->
+<div class="container">
+
+  <!-- ===== 页头：5 页完全一致，只改 .active 的位置 ===== -->
+  <div class="site-header">
+    <a class="logo" href="index.htm">
+      <img src="images/icons/logo.png" alt="校园自习空间预约平台">
+    </a>
+    <ul class="site-nav">
+      <li><a href="index.htm">首页</a></li>
+      <li><a href="ls_01.html">自习室列表</a></li>
+      <li><a class="active" href="ls_02.html">在线预约</a></li>
+      <li><a href="ls_03.html">预约须知</a></li>
+      <li><a href="ls_04.html">关于我们</a></li>
+    </ul>
+  </div>
+
+  <!-- ===== 面包屑：首页不加，其余 4 页都有 ===== -->
+  <div class="breadcrumb">
+    <a href="index.htm">首页</a> &gt;
+    <a href="ls_01.html">自习室列表</a> &gt;
+    <span>在线预约</span>
+  </div>
+
+  <!-- ===== 主体：两栏 ===== -->
+  <div class="main">
+
+    <!-- 主内容区 70% -->
+    <div class="content">
+
+      <!-- 提示条：静态站必须说明清楚，否则答辩会被问"为什么提交没反应" -->
+      <div class="notice notice-warn">
+        本站为静态演示站，表单提交后仅跳转到「预约须知」页面，<strong>不会产生真实预约记录</strong>。正式预约请到图书馆一层服务台办理。
+      </div>
+
+      <h2 class="section-title">填写预约信息</h2>
+      <p class="section-sub">带 * 的为必填项，请如实填写，否则预约无效。</p>
+
+      <!-- ===== 预约表单：action 直接跳 ls_03，静态站唯一的"闭环"方式 ===== -->
+      <form class="form" action="ls_03.html" method="get">
+
+        <div class="form-item">
+          <label class="form-label" for="name">姓名 *</label>
+          <input class="form-input" type="text" id="name" name="name" placeholder="请输入真实姓名" required>
+        </div>
+
+        <div class="form-item">
+          <label class="form-label" for="sid">学号 *</label>
+          <input class="form-input" type="text" id="sid" name="sid" placeholder="10 位学号，如 2023010101" maxlength="10" required>
+          <p class="form-tip">学号用于核验在校身份，请勿填写他人学号。</p>
+        </div>
+
+        <div class="form-item">
+          <label class="form-label" for="phone">手机号 *</label>
+          <input class="form-input" type="tel" id="phone" name="phone" placeholder="11 位手机号码" maxlength="11" required>
+          <p class="form-tip">若自习室临时调整，我们会通过该号码通知你。</p>
+        </div>
+
+        <div class="form-item">
+          <label class="form-label" for="date">预约日期 *</label>
+          <input class="form-input" type="date" id="date" name="date" required>
+          <p class="form-tip">可预约未来 7 天内的日期，当天预约请在开放时间内到馆。</p>
+        </div>
+
+        <div class="form-item">
+          <label class="form-label" for="period">时间段 *</label>
+          <select class="form-select" id="period" name="period" required>
+            <option value="">请选择时间段</option>
+            <option value="08:00-10:00">08:00 - 10:00</option>
+            <option value="10:00-12:00">10:00 - 12:00</option>
+            <option value="13:00-15:00">13:00 - 15:00</option>
+            <option value="15:00-17:00">15:00 - 17:00</option>
+            <option value="18:00-20:00">18:00 - 20:00</option>
+            <option value="20:00-22:00">20:00 - 22:00</option>
+          </select>
+        </div>
+
+        <div class="form-item">
+          <label class="form-label" for="room">自习室 *</label>
+          <select class="form-select" id="room" name="room" required>
+            <option value="">请选择自习室</option>
+            <option value="A-201">静思阅览室（A-201）</option>
+            <option value="A-305">明德自习室（A-305）</option>
+            <option value="B-102">格物自习室（B-102）</option>
+            <option value="1F">开放自习大厅（1F）</option>
+            <option value="C-401">考研专区（C-401）</option>
+            <option value="D-001">通宵自习室（D-001）</option>
+          </select>
+          <p class="form-tip">各室空位情况请先查看 <a href="ls_01.html">自习室列表</a>。</p>
+        </div>
+
+        <div class="form-item">
+          <label class="form-label" for="people">预约人数 *</label>
+          <input class="form-input" type="number" id="people" name="people" min="1" max="6" value="1" required>
+          <p class="form-tip">单次最多预约 6 人，超过请到服务台申请团体预约。</p>
+        </div>
+
+        <div class="form-item">
+          <label class="form-label" for="purpose">自习用途</label>
+          <textarea class="form-textarea" id="purpose" name="purpose" rows="4" placeholder="如：考研复习、课程作业、小组讨论……"></textarea>
+          <p class="form-tip">选填，有助于我们为你安排更合适的区域。</p>
+        </div>
+
+        <div class="form-item">
+          <label class="form-label" for="agree">
+            <input type="checkbox" id="agree" name="agree" value="yes" required>
+            我已阅读并同意 <a href="ls_03.html">《预约须知》</a>
+          </label>
+          <p class="form-tip">未勾选无法提交；连续 3 次预约未到将暂停预约权限 7 天。</p>
+        </div>
+
+        <div class="form-actions">
+          <button class="btn btn-primary" type="submit">提交预约</button>
+          <button class="btn btn-ghost" type="reset">重置表单</button>
+        </div>
+
+      </form>
+
+      <!-- ===== 表单说明：p + ul + a ===== -->
+      <div class="section">
+        <h3 class="section-title">填写说明</h3>
+        <p class="section-sub">提交前请确认以下四点，可避免大部分预约失败：</p>
+        <ul class="rule-list">
+          <li>姓名与学号必须一致，系统会与教务库核对，不一致的预约将被自动取消。</li>
+          <li>同一学号同一天只能预约一个时间段，重复提交以最后一次为准。</li>
+          <li>请提前 10 分钟到所选自习室扫码签到，超时 20 分钟未签到视为违约。</li>
+          <li>如需取消，请在最晚预约开始前 2 小时操作，取消不计入违约。</li>
+        </ul>
+        <p class="section-sub">
+          完整规则见 <a href="ls_03.html">预约须知</a>，选室前建议先看 <a href="ls_01.html">自习室列表</a> 的空位状态。
+        </p>
+      </div>
+
+    </div>
+
+    <!-- 侧栏 30% -->
+    <div class="aside">
+
+      <div class="card">
+        <h3 class="card-title">开放时间</h3>
+        <p class="card-text">
+          周一至周五 08:00 - 22:00<br>
+          周六、周日 09:00 - 21:00<br>
+          法定节假日闭馆
+        </p>
+      </div>
+
+      <div class="card">
+        <h3 class="card-title">预约小贴士</h3>
+        <p class="card-text">
+          ① 高峰期（19:00 - 21:00）建议提前一天预约<br>
+          ② 考研专区仅限大三及以上同学<br>
+          ③ 团体讨论请选择格物自习室
+        </p>
+      </div>
+
+      <div class="card">
+        <h3 class="card-title">遇到问题？</h3>
+        <p class="card-text">服务台：图书馆一层大厅东侧<br>电话：0000-00000000</p>
+        <p><a class="btn btn-ghost" href="ls_04.html">联系我们</a></p>
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- ===== 页脚：4 列 + 版权，5 页一致 ===== -->
+  <div class="site-footer">
+    <div class="row">
+      <div class="footer-col">
+        <h3 class="card-title">关于平台</h3>
+        <p class="card-text">校园自习空间预约平台，为学生提供空位查询与在线预约服务。</p>
+      </div>
+      <div class="footer-col">
+        <h3 class="card-title">快捷入口</h3>
+        <ul>
+          <li><a href="index.htm">首页</a></li>
+          <li><a href="ls_01.html">自习室列表</a></li>
+          <li><a href="ls_03.html">预约须知</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3 class="card-title">开放时间</h3>
+        <p class="card-text">周一至周五 08:00 - 22:00<br>周末 09:00 - 21:00</p>
+      </div>
+      <div class="footer-col">
+        <h3 class="card-title">联系方式</h3>
+        <ul>
+          <li>电话：0000-00000000</li>
+          <li>邮箱：study@example.edu.cn</li>
+          <li>地址：图书馆一层大厅东侧</li>
+        </ul>
+      </div>
+    </div>
+    <p class="copyright">© 2026 校园自习空间预约平台 · 课程设计作品（静态演示站，无后台）</p>
+  </div>
+
+</div>
+
+</body>
+</html>
