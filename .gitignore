@@ -1,0 +1,14 @@
+# 系统 / 编辑器产生的垃圾，不进仓库
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
+
+# 临时文件与日志
+*.tmp
+*.log
+
+# 比赛提交用的打包文件，不入库
+*.zip
+*.rar
