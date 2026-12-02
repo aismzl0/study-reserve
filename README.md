@@ -40,6 +40,7 @@ study-reserve/
 │  └─ icons/            logo.png、no-img.png 等小图
 ├─ docs/
 │  ├─ architecture.md   项目结构与架构方案（开工唯一事实来源）
+│  ├─ skeleton.html     页面骨架模板（复制到根目录再改，别从零写）
 │  └─ check-links.ps1   死链自检脚本
 └─ README.md            本文件
 ```
@@ -63,7 +64,7 @@ study-reserve/
 可用的 class 全部列在 `docs/architecture.md` §6「CSS 契约表」。**表里没有的样式不要自己写**，
 发现缺样式就在群里提一句，由组长加到 `style.css`。
 
-页面骨架统一为（不要自己另发明结构）：
+页面骨架统一为（不要自己另发明结构，直接复制 `docs/skeleton.html`，把 `<link>` 改成 `css/style.css`）：
 
 ```html
 <div class="container">

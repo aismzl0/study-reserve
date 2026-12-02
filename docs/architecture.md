@@ -47,6 +47,7 @@ study-reserve/
 │
 ├─ docs/
 │  ├─ architecture.md       本文件
+│  ├─ skeleton.html         页面骨架模板（复制到根目录，改 <link> 与标题即可）
 │  ├─ check-links.ps1       死链自检脚本（组长用）
 │  └─ 答辩要点.md           提交/答辩前补
 │
