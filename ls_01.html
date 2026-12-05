@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>自习室列表 - 校园自习空间预约平台</title>
+  <meta name="description" content="全校 6 个自习空间的楼层、容量、开放时间、插座与实时空位状态一览，可直接跳转预约。">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ===== 外层容器：全站唯一，1200px 居中 ===== -->
+<div class="container">
+
+  <!-- ===== 页头：5 页完全一致，只改 .active 的位置 ===== -->
+  <div class="site-header">
+    <a class="logo" href="index.htm">
+      <img src="images/icons/logo.png" alt="校园自习空间预约平台">
+    </a>
+    <ul class="site-nav">
+      <li><a href="index.htm">首页</a></li>
+      <li><a class="active" href="ls_01.html">自习室列表</a></li>
+      <li><a href="ls_02.html">在线预约</a></li>
+      <li><a href="ls_03.html">预约须知</a></li>
+      <li><a href="ls_04.html">关于我们</a></li>
+    </ul>
+  </div>
+
+  <!-- ===== 面包屑：首页不加，其余 4 页都有 ===== -->
+  <div class="breadcrumb">
+    <a href="index.htm">首页</a> &gt;
+    <span>自习室列表</span>
+  </div>
+
+  <!-- ===== 主体：两栏 ===== -->
+  <div class="main">
+
+    <!-- 主内容区 70% -->
+    <div class="content">
+
+      <!-- ① 筛选说明：p -->
+      <h2 class="section-title">全部自习室</h2>
+      <p class="section-sub">共 6 个自习空间 · 按楼层从低到高排列 · 状态每 30 分钟更新</p>
+      <p>
+        选室建议先看「状态」列：标为<span class="badge badge-free">有空位</span>的自习室可以直接预约；
+        标为<span class="badge badge-full">已满</span>的请换一间，或到服务台询问临时加座。
+        需要插座、需要讨论区、需要通宵自习的同学，请留意表格里的备注与下方图文卡说明。
+      </p>
+      <div class="notice">
+        预约前请确认自习室的开放时间与你的时间段一致：通宵自习室 22:00 之后才对号入座，
+        白天时段不开放预约。
+      </div>
+
+      <!-- ② 自习室总表：table + badge + a -->
+      <div class="section">
+        <h2 class="section-title">状态总表</h2>
+        <p class="section-sub">容量为座位总数，不代表当前剩余；剩余座位以现场签到系统为准。</p>
+        <table class="table">
+          <caption>校园自习空间一览（演示数据）</caption>
+          <thead>
+            <tr>
+              <th>自习室</th>
+              <th>编号</th>
+              <th>楼层</th>
+              <th>容量</th>
+              <th>开放时间</th>
+              <th>插座</th>
+              <th>状态</th>
+              <th>操作</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>静思阅览室</td>
+              <td>A-201</td>
+              <td>2F</td>
+              <td>60 座</td>
+              <td class="nowrap">08:00 - 22:00</td>
+              <td>全席配备</td>
+              <td><span class="badge badge-free">有空位</span></td>
+              <td><a href="ls_02.html?room=A-201">预约</a></td>
+            </tr>
+            <tr>
+              <td>明德自习室</td>
+              <td>A-305</td>
+              <td>3F</td>
+              <td>48 座</td>
+              <td class="nowrap">08:00 - 22:00</td>
+              <td>靠墙一排</td>
+              <td><span class="badge badge-free">有空位</span></td>
+              <td><a href="ls_02.html?room=A-305">预约</a></td>
+            </tr>
+            <tr>
+              <td>格物自习室</td>
+              <td>B-102</td>
+              <td>1F</td>
+              <td>36 座</td>
+              <td class="nowrap">08:00 - 21:30</td>
+              <td>全席配备</td>
+              <td><span class="badge badge-free">有空位</span></td>
+              <td><a href="ls_02.html?room=B-102">预约</a></td>
+            </tr>
+            <tr>
+              <td>开放自习大厅</td>
+              <td>1F</td>
+              <td>1F</td>
+              <td>120 座</td>
+              <td class="nowrap">07:00 - 22:30</td>
+              <td>无障碍</td>
+              <td><span class="badge badge-full">已满</span></td>
+              <td><a href="ls_02.html">换室预约</a></td>
+            </tr>
+            <tr>
+              <td>考研专区</td>
+              <td>C-401</td>
+              <td>4F</td>
+              <td>80 座</td>
+              <td class="nowrap">07:30 - 23:00</td>
+              <td>全席配备</td>
+              <td><span class="badge badge-free">有空位</span></td>
+              <td><a href="ls_02.html?room=C-401">预约</a></td>
+            </tr>
+            <tr>
+              <td>通宵自习室</td>
+              <td>D-001</td>
+              <td>B1</td>
+              <td>40 座</td>
+              <td class="nowrap">22:00 - 次日 06:00</td>
+              <td>全席配备</td>
+              <td><span class="badge badge-free">有空位</span></td>
+              <td><a href="ls_02.html?room=D-001">预约</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- ③ 图文卡：card-grid + img + a -->
+      <div class="section">
+        <h2 class="section-title">按自习室查看</h2>
+        <p class="section-sub">每间自习室的座位布局、噪音等级与适合人群，选室前先看一眼。</p>
+        <ul class="card-grid">
+          <li>
+            <div class="card">
+              <img src="images/rooms/room-01.jpg" alt="静思阅览室 A-201 座位实拍">
+              <h3 class="card-title">静思阅览室 A-201</h3>
+              <p class="card-text">2F 东侧 · 60 座 · 全席插座<br>全馆最安静的一间，要求全程静音，适合刷题与背单词。</p>
+              <a class="btn btn-primary" href="ls_02.html?room=A-201">预约这间</a>
+            </div>
+          </li>
+          <li>
+            <div class="card">
+              <img src="images/rooms/room-02.jpg" alt="明德自习室 A-305 座位实拍">
+              <h3 class="card-title">明德自习室 A-305</h3>
+              <p class="card-text">3F 中厅 · 48 座 · 靠墙一排插座<br>采光最好，午后西晒，适合长时间阅读与写论文。</p>
+              <a class="btn btn-primary" href="ls_02.html?room=A-305">预约这间</a>
+            </div>
+          </li>
+          <li>
+            <div class="card">
+              <img src="images/rooms/room-03.jpg" alt="格物自习室 B-102 座位实拍">
+              <h3 class="card-title">格物自习室 B-102</h3>
+              <p class="card-text">1F 西侧 · 36 座 · 全席插座<br>允许低声讨论，小组作业与课程设计可以预约这里。</p>
+              <a class="btn btn-primary" href="ls_02.html?room=B-102">预约这间</a>
+            </div>
+          </li>
+          <li>
+            <div class="card">
+              <img src="images/rooms/room-04.jpg" alt="开放自习大厅 1F 座位实拍">
+              <h3 class="card-title">开放自习大厅 1F</h3>
+              <p class="card-text">1F 大厅 · 120 座 · 插座较少<br>无需预约的自助区，人多时流动性大，适合短时间学习。</p>
+              <a class="btn btn-ghost" href="ls_02.html?room=1F">预约这间</a>
+            </div>
+          </li>
+          <li>
+            <div class="card">
+              <img src="images/rooms/room-05.jpg" alt="考研专区 C-401 座位实拍">
+              <h3 class="card-title">考研专区 C-401</h3>
+              <p class="card-text">4F 北侧 · 80 座 · 全席插座<br>仅限大三及以上同学，可申请固定座位，单次最长 12 小时。</p>
+              <a class="btn btn-primary" href="ls_02.html?room=C-401">预约这间</a>
+            </div>
+          </li>
+          <li>
+            <div class="card">
+              <img src="images/rooms/room-06.jpg" alt="通宵自习室 D-001 座位实拍">
+              <h3 class="card-title">通宵自习室 D-001</h3>
+              <p class="card-text">B1 层 · 40 座 · 全席插座<br>22:00 后开放，进出需刷学生卡，考前一周免预约。</p>
+              <a class="btn btn-primary" href="ls_02.html?room=D-001">预约这间</a>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <!-- ④ 静态翻页：pagination -->
+      <ul class="pagination">
+        <li><span>上一页</span></li>
+        <li><span class="active">1</span></li>
+        <li><a href="ls_01.html">2</a></li>
+        <li><a href="ls_01.html">3</a></li>
+        <li><a href="ls_01.html">下一页</a></li>
+      </ul>
+
+    </div>
+
+    <!-- 侧栏 30% -->
+    <div class="aside">
+
+      <div class="card">
+        <h3 class="card-title">状态说明</h3>
+        <p class="card-text">
+          <span class="badge badge-free">有空位</span> 剩余座位 &gt; 10%<br>
+          <span class="badge badge-full">已满</span> 剩余座位 ≤ 10%<br>
+          数据每 30 分钟同步一次签到系统。
+        </p>
+      </div>
+
+      <div class="card">
+        <h3 class="card-title">开放时间</h3>
+        <p class="card-text">
+          周一至周五 08:00 - 22:00<br>
+          周六、周日 09:00 - 21:00<br>
+          法定节假日闭馆
+        </p>
+      </div>
+
+      <div class="card">
+        <h3 class="card-title">都满了怎么办</h3>
+        <p class="card-text">
+          ① 换一间：3F 明德自习室通常还有空位<br>
+          ② 等一会儿：19:00 - 21:00 是高峰，之后会陆续空出<br>
+          ③ 找服务台：可申请临时加座
+        </p>
+        <p><a class="btn btn-ghost" href="ls_03.html">看预约规则</a></p>
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- ===== 页脚：4 列 + 版权，5 页一致 ===== -->
+  <div class="site-footer">
+    <div class="row">
+      <div class="footer-col">
+        <h3 class="card-title">关于平台</h3>
+        <p class="card-text">校园自习空间预约平台，为学生提供空位查询与在线预约服务。</p>
+      </div>
+      <div class="footer-col">
+        <h3 class="card-title">快捷入口</h3>
+        <ul>
+          <li><a href="index.htm">首页</a></li>
+          <li><a href="ls_01.html">自习室列表</a></li>
+          <li><a href="ls_03.html">预约须知</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3 class="card-title">开放时间</h3>
+        <p class="card-text">周一至周五 08:00 - 22:00<br>周末 09:00 - 21:00</p>
+      </div>
+      <div class="footer-col">
+        <h3 class="card-title">联系方式</h3>
+        <ul>
+          <li>电话：0000-00000000</li>
+          <li>邮箱：study@example.edu.cn</li>
+          <li>地址：图书馆一层大厅东侧</li>
+        </ul>
+      </div>
+    </div>
+    <p class="copyright">© 2026 校园自习空间预约平台 · 课程设计作品（静态演示站，无后台）</p>
+  </div>
+
+</div>
+
+</body>
+</html>
