@@ -583,6 +583,9 @@ input, select, textarea, button { font-family: inherit; font-size: inherit; }
 /* == 18 响应式 =========================================================== */
 @media (max-width: 992px) {
   .main { flex-direction: column; gap: 24px; }
+  /* 竖排后 align-items 仍是 flex-start，.content 会被算成 max-content 宽度
+     （卡片一行两张 = 672px），在 992px 以下的窗口里横向溢出。必须显式给 100%。 */
+  .content { width: 100%; }
   .aside { flex: 1 1 auto; width: 100%; }
   .aside .card { width: 100%; }
   .col-3, .col-4 { flex: 0 0 50%; max-width: 50%; }
